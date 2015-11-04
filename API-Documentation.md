@@ -20,7 +20,7 @@ Feel free to dig around
 - Response body as below.
 
 ```javascript
-[{"name":"monsters","repoUrl":"http://monsters.com/repo.git"},{"name":"creatures","repoUrl":"ssh://creatures.com/repo.git"}]
+[{"name":"monsters","id":1,"repoUrl":"http://monsters.com/repo.git"},{"name":"creatures","id":2,"repoUrl":"ssh://creatures.com/repo.git"}]
 ```
 
 ## GET /products/:id/features
@@ -41,6 +41,6 @@ Feel free to dig around
 - Response body as below.
 
 ```javascript
-["features",[["creatures",[["swamp-thing",[["vegetable-mind-control.feature",[]],["limb-regeneration.feature",[]]]],["wolfman",[["shape-shifting.feature",[]],["animal-instincts.feature",[]]]]]]]]
+{"forest":[{"forest":[{"forest":[{"forest":[],"label":"vegetable-mind-control.feature"},{"forest":[],"label":"limb-regeneration.feature"}],"label":"swamp-thing"},{"forest":[{"forest":[],"label":"shape-shifting.feature"},{"forest":[],"label":"animal-instincts.feature"}],"label":"wolfman"}],"label":"creatures"}],"label":"features"}
 ```
 
