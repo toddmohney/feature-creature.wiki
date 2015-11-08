@@ -84,39 +84,63 @@ Feel free to dig around
 
 ```javascript
 {
+    "fileDescription": {
+        "filePath": "features",
+        "fileName": "features"
+    },
     "forest": [
         {
+            "fileDescription": {
+                "filePath": "features/creatures",
+                "fileName": "creatures"
+            },
             "forest": [
                 {
+                    "fileDescription": {
+                        "filePath": "features/creatures/swamp-thing",
+                        "fileName": "swamp-thing"
+                    },
                     "forest": [
                         {
-                            "forest": [],
-                            "label": "vegetable-mind-control.feature"
+                            "fileDescription": {
+                                "filePath": "features/creatures/swamp-thing/vegetable-mind-control.feature",
+                                "fileName": "vegetable-mind-control.feature"
+                            },
+                            "forest": []
                         },
                         {
-                            "forest": [],
-                            "label": "limb-regeneration.feature"
+                            "fileDescription": {
+                                "filePath": "features/creatures/swamp-thing/limb-regeneration.feature",
+                                "fileName": "limb-regeneration.feature"
+                            },
+                            "forest": []
                         }
-                    ],
-                    "label": "swamp-thing"
+                    ]
                 },
                 {
+                    "fileDescription": {
+                        "filePath": "features/creatures/wolfman",
+                        "fileName": "wolfman"
+                    },
                     "forest": [
                         {
-                            "forest": [],
-                            "label": "shape-shifting.feature"
+                            "fileDescription": {
+                                "filePath": "features/creatures/wolfman/shape-shifting.feature",
+                                "fileName": "shape-shifting.feature"
+                            },
+                            "forest": []
                         },
                         {
-                            "forest": [],
-                            "label": "animal-instincts.feature"
+                            "fileDescription": {
+                                "filePath": "features/creatures/wolfman/animal-instincts.feature",
+                                "fileName": "animal-instincts.feature"
+                            },
+                            "forest": []
                         }
-                    ],
-                    "label": "wolfman"
+                    ]
                 }
-            ],
-            "label": "creatures"
+            ]
         }
-    ],
-    "label": "features"
+    ]
 }
 ```
