@@ -84,7 +84,7 @@ Feel free to dig around
 
 ```javascript
 {
-    "id": 1,
+    "id": null,
     "title": "mutation",
     "productID": 10,
     "description": "The genetic alteration granting monster powers"
@@ -272,10 +272,10 @@ Feel free to dig around
 
 ```javascript
 {
-    "id": 2,
-    "title": "monster hunter",
+    "id": null,
+    "title": "monster magnet",
     "productID": 10,
-    "description": "A hunter specializing in the elimination of monsters."
+    "description": "A person or object which attracts monsters"
 }
 ```
 
@@ -292,9 +292,9 @@ Feel free to dig around
 
 ```javascript
 {
-    "id": 2,
-    "title": "monster hunter",
+    "id": 4,
+    "title": "monster magnet",
     "productID": 10,
-    "description": "A hunter specializing in the elimination of monsters."
+    "description": "A person or object which attracts monsters"
 }
 ```
