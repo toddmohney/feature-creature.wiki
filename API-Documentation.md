@@ -144,3 +144,66 @@ Feel free to dig around
     ]
 }
 ```
+
+## GET /products/:id/domain-terms
+
+#### Captures:
+
+- *id*: Product id
+
+#### Response:
+
+- Status code 200
+- Headers: []
+
+- Supported content types are:
+
+    - `application/json`
+
+- Response body as below.
+
+```javascript
+[{"id":1,"title":"mutation","productID":10,"description":"The genetic alteration granting monster powers"},{"id":2,"title":"vampirism","productID":10,"description":"The disease affecting Vampires"}]
+```
+
+## POST /products/:id/domain-terms
+
+#### Captures:
+
+- *id*: Product id
+
+#### Request:
+
+- Supported content types are:
+
+    - `application/json`
+
+- Example: `application/json`
+
+```javascript
+{
+    "title": "mutation",
+    "productId": 10,
+    "description": "The genetic alteration granting monster powers"
+}
+```
+
+#### Response:
+
+- Status code 201
+- Headers: []
+
+- Supported content types are:
+
+    - `application/json`
+
+- Response body as below.
+
+```javascript
+{
+    "id": 1,
+    "title": "mutation",
+    "productID": 10,
+    "description": "The genetic alteration granting monster powers"
+}
+```
