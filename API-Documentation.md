@@ -34,6 +34,83 @@ Feel free to dig around
 ]
 ```
 
+## GET /products/:id/domain-terms
+
+#### Captures:
+
+- *id*: Product id
+
+#### Response:
+
+- Status code 200
+- Headers: []
+
+- Supported content types are:
+
+    - `application/json`
+
+- Response body as below.
+
+```javascript
+[
+    {
+        "id": 1,
+        "title": "mutation",
+        "productID": 10,
+        "description": "The genetic alteration granting monster powers"
+    },
+    {
+        "id": 2,
+        "title": "vampirism",
+        "productID": 10,
+        "description": "The disease affecting Vampires"
+    }
+]
+```
+
+## POST /products/:id/domain-terms
+
+#### Captures:
+
+- *id*: Product id
+
+#### Request:
+
+- Supported content types are:
+
+    - `application/json`
+
+- Example: `application/json`
+
+```javascript
+{
+    "id": 1,
+    "title": "mutation",
+    "productID": 10,
+    "description": "The genetic alteration granting monster powers"
+}
+```
+
+#### Response:
+
+- Status code 201
+- Headers: []
+
+- Supported content types are:
+
+    - `application/json`
+
+- Response body as below.
+
+```javascript
+{
+    "id": 1,
+    "title": "mutation",
+    "productID": 10,
+    "description": "The genetic alteration granting monster powers"
+}
+```
+
 ## GET /products/:id/feature
 
 #### Captures:
@@ -145,7 +222,7 @@ Feel free to dig around
 }
 ```
 
-## GET /products/:id/domain-terms
+## GET /products/:id/user-roles
 
 #### Captures:
 
@@ -163,10 +240,23 @@ Feel free to dig around
 - Response body as below.
 
 ```javascript
-[{"id":1,"title":"mutation","productID":10,"description":"The genetic alteration granting monster powers"},{"id":2,"title":"vampirism","productID":10,"description":"The disease affecting Vampires"}]
+[
+    {
+        "id": 1,
+        "title": "monster maker",
+        "productID": 10,
+        "description": "A scientist responsible for creating abominable life forms."
+    },
+    {
+        "id": 2,
+        "title": "monster hunter",
+        "productID": 10,
+        "description": "A hunter specializing in the elimination of monsters."
+    }
+]
 ```
 
-## POST /products/:id/domain-terms
+## POST /products/:id/user-roles
 
 #### Captures:
 
@@ -182,9 +272,10 @@ Feel free to dig around
 
 ```javascript
 {
-    "title": "mutation",
-    "productId": 10,
-    "description": "The genetic alteration granting monster powers"
+    "id": 2,
+    "title": "monster hunter",
+    "productID": 10,
+    "description": "A hunter specializing in the elimination of monsters."
 }
 ```
 
@@ -201,9 +292,9 @@ Feel free to dig around
 
 ```javascript
 {
-    "id": 1,
-    "title": "mutation",
+    "id": 2,
+    "title": "monster hunter",
     "productID": 10,
-    "description": "The genetic alteration granting monster powers"
+    "description": "A hunter specializing in the elimination of monsters."
 }
 ```
