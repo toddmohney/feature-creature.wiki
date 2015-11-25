@@ -34,6 +34,43 @@ Feel free to dig around
 ]
 ```
 
+## POST /products
+
+#### Request:
+
+- Supported content types are:
+
+    - `application/json`
+
+- Example: `application/json`
+
+```javascript
+{
+    "name": "creatures",
+    "id": 2,
+    "repoUrl": "ssh://creatures.com/repo.git"
+}
+```
+
+#### Response:
+
+- Status code 201
+- Headers: []
+
+- Supported content types are:
+
+    - `application/json`
+
+- Response body as below.
+
+```javascript
+{
+    "name": "creatures",
+    "id": 2,
+    "repoUrl": "ssh://creatures.com/repo.git"
+}
+```
+
 ## GET /products/:id/domain-terms
 
 #### Captures:
@@ -84,10 +121,10 @@ Feel free to dig around
 
 ```javascript
 {
-    "id": null,
-    "title": "mutation",
+    "id": 2,
+    "title": "monsterism",
     "productID": 10,
-    "description": "The genetic alteration granting monster powers"
+    "description": "The quality of being a monster"
 }
 ```
 
@@ -104,10 +141,10 @@ Feel free to dig around
 
 ```javascript
 {
-    "id": 1,
-    "title": "mutation",
+    "id": 2,
+    "title": "monsterism",
     "productID": 10,
-    "description": "The genetic alteration granting monster powers"
+    "description": "The quality of being a monster"
 }
 ```
 
@@ -292,7 +329,7 @@ Feel free to dig around
 
 ```javascript
 {
-    "id": 4,
+    "id": null,
     "title": "monster magnet",
     "productID": 10,
     "description": "A person or object which attracts monsters"
